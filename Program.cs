@@ -16,8 +16,8 @@ namespace seProyectoCrediticio
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-           // Application.Run(new FormCaptura());
-            Application.Run(new PantallaPrincipal());
+           Application.Run(new FormCaptura());
+           // Application.Run(new PantallaPrincipal());
         }
     }
 }

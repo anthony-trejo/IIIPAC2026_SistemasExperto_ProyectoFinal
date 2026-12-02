@@ -59,12 +59,12 @@
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.label19 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
-            this.btnGuardarInformacion = new System.Windows.Forms.Button();
             this.cmbDependientes = new System.Windows.Forms.ComboBox();
             this.cmbPlazo = new System.Windows.Forms.ComboBox();
             this.cmbAntiguedad = new System.Windows.Forms.ComboBox();
             this.cmbAnteriores = new System.Windows.Forms.ComboBox();
             this.cmbMora = new System.Windows.Forms.ComboBox();
+            this.btnGuardarInformacion = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -331,15 +331,6 @@
             this.label20.TabIndex = 33;
             this.label20.Text = "Historial Crediticio";
             // 
-            // btnGuardarInformacion
-            // 
-            this.btnGuardarInformacion.Location = new System.Drawing.Point(215, 576);
-            this.btnGuardarInformacion.Name = "btnGuardarInformacion";
-            this.btnGuardarInformacion.Size = new System.Drawing.Size(133, 23);
-            this.btnGuardarInformacion.TabIndex = 36;
-            this.btnGuardarInformacion.Text = "Guardar Informacion ";
-            this.btnGuardarInformacion.UseVisualStyleBackColor = true;
-            // 
             // cmbDependientes
             // 
             this.cmbDependientes.FormattingEnabled = true;
@@ -380,17 +371,26 @@
             this.cmbMora.Size = new System.Drawing.Size(102, 21);
             this.cmbMora.TabIndex = 41;
             // 
+            // btnGuardarInformacion
+            // 
+            this.btnGuardarInformacion.Location = new System.Drawing.Point(267, 582);
+            this.btnGuardarInformacion.Name = "btnGuardarInformacion";
+            this.btnGuardarInformacion.Size = new System.Drawing.Size(75, 23);
+            this.btnGuardarInformacion.TabIndex = 42;
+            this.btnGuardarInformacion.Text = "Guardar";
+            this.btnGuardarInformacion.UseVisualStyleBackColor = true;
+            // 
             // FormCaptura
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(601, 643);
+            this.Controls.Add(this.btnGuardarInformacion);
             this.Controls.Add(this.cmbMora);
             this.Controls.Add(this.cmbAnteriores);
             this.Controls.Add(this.cmbAntiguedad);
             this.Controls.Add(this.cmbPlazo);
             this.Controls.Add(this.cmbDependientes);
-            this.Controls.Add(this.btnGuardarInformacion);
             this.Controls.Add(this.label20);
             this.Controls.Add(this.label19);
             this.Controls.Add(this.textBox1);
@@ -463,12 +463,12 @@
         private System.Windows.Forms.TextBox textBox1;
         private System.Windows.Forms.Label label19;
         private System.Windows.Forms.Label label20;
-        private System.Windows.Forms.Button btnGuardarInformacion;
         private System.Windows.Forms.ComboBox cmbDependientes;
         private System.Windows.Forms.ComboBox cmbPlazo;
         private System.Windows.Forms.ComboBox cmbAntiguedad;
         private System.Windows.Forms.ComboBox cmbAnteriores;
         private System.Windows.Forms.ComboBox cmbMora;
+        private System.Windows.Forms.Button btnGuardarInformacion;
     }
 }
 

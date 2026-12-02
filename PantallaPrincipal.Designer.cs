@@ -33,7 +33,7 @@
             this.btnNuevoCliente = new System.Windows.Forms.Button();
             this.btnEditar = new System.Windows.Forms.Button();
             this.btnEliminar = new System.Windows.Forms.Button();
-            this.btnEvaluar = new System.Windows.Forms.Button();
+            this.btnEvaluarReglas = new System.Windows.Forms.Button();
             this.label3 = new System.Windows.Forms.Label();
             this.txtBuscar = new System.Windows.Forms.TextBox();
             this.btnBuscar = new System.Windows.Forms.Button();
@@ -43,6 +43,7 @@
             this.label6 = new System.Windows.Forms.Label();
             this.txtResReglas = new System.Windows.Forms.TextBox();
             this.txtResGroq = new System.Windows.Forms.TextBox();
+            this.btnEvaluarGrop = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -89,19 +90,19 @@
             this.btnEliminar.Text = "Eleminar";
             this.btnEliminar.UseVisualStyleBackColor = true;
             // 
-            // btnEvaluar
+            // btnEvaluarReglas
             // 
-            this.btnEvaluar.Location = new System.Drawing.Point(322, 46);
-            this.btnEvaluar.Name = "btnEvaluar";
-            this.btnEvaluar.Size = new System.Drawing.Size(75, 23);
-            this.btnEvaluar.TabIndex = 7;
-            this.btnEvaluar.Text = "Evaluar";
-            this.btnEvaluar.UseVisualStyleBackColor = true;
+            this.btnEvaluarReglas.Location = new System.Drawing.Point(757, 368);
+            this.btnEvaluarReglas.Name = "btnEvaluarReglas";
+            this.btnEvaluarReglas.Size = new System.Drawing.Size(100, 23);
+            this.btnEvaluarReglas.TabIndex = 7;
+            this.btnEvaluarReglas.Text = "Evaluar Reglas";
+            this.btnEvaluarReglas.UseVisualStyleBackColor = true;
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(403, 51);
+            this.label3.Location = new System.Drawing.Point(322, 51);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(154, 13);
             this.label3.TabIndex = 8;
@@ -109,14 +110,14 @@
             // 
             // txtBuscar
             // 
-            this.txtBuscar.Location = new System.Drawing.Point(563, 48);
+            this.txtBuscar.Location = new System.Drawing.Point(472, 49);
             this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(230, 20);
+            this.txtBuscar.Size = new System.Drawing.Size(264, 20);
             this.txtBuscar.TabIndex = 9;
             // 
             // btnBuscar
             // 
-            this.btnBuscar.Location = new System.Drawing.Point(799, 46);
+            this.btnBuscar.Location = new System.Drawing.Point(757, 47);
             this.btnBuscar.Name = "btnBuscar";
             this.btnBuscar.Size = new System.Drawing.Size(75, 23);
             this.btnBuscar.TabIndex = 10;
@@ -173,11 +174,21 @@
             this.txtResGroq.Size = new System.Drawing.Size(557, 20);
             this.txtResGroq.TabIndex = 16;
             // 
+            // btnEvaluarGrop
+            // 
+            this.btnEvaluarGrop.Location = new System.Drawing.Point(757, 412);
+            this.btnEvaluarGrop.Name = "btnEvaluarGrop";
+            this.btnEvaluarGrop.Size = new System.Drawing.Size(100, 23);
+            this.btnEvaluarGrop.TabIndex = 17;
+            this.btnEvaluarGrop.Text = "Evaluar Grop";
+            this.btnEvaluarGrop.UseVisualStyleBackColor = true;
+            // 
             // PantallaPrincipal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(883, 450);
+            this.Controls.Add(this.btnEvaluarGrop);
             this.Controls.Add(this.txtResGroq);
             this.Controls.Add(this.txtResReglas);
             this.Controls.Add(this.label6);
@@ -187,7 +198,7 @@
             this.Controls.Add(this.btnBuscar);
             this.Controls.Add(this.txtBuscar);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.btnEvaluar);
+            this.Controls.Add(this.btnEvaluarReglas);
             this.Controls.Add(this.btnEliminar);
             this.Controls.Add(this.btnEditar);
             this.Controls.Add(this.btnNuevoCliente);
@@ -209,7 +220,7 @@
         private System.Windows.Forms.Button btnNuevoCliente;
         private System.Windows.Forms.Button btnEditar;
         private System.Windows.Forms.Button btnEliminar;
-        private System.Windows.Forms.Button btnEvaluar;
+        private System.Windows.Forms.Button btnEvaluarReglas;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TextBox txtBuscar;
         private System.Windows.Forms.Button btnBuscar;
@@ -219,5 +230,6 @@
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.TextBox txtResReglas;
         private System.Windows.Forms.TextBox txtResGroq;
+        private System.Windows.Forms.Button btnEvaluarGrop;
     }
 }
