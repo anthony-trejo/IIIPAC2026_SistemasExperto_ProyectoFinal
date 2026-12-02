@@ -1,0 +1,14 @@
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\bin\Debug\seProyectoCrediticio.exe.config
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\bin\Debug\seProyectoCrediticio.exe
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\bin\Debug\seProyectoCrediticio.pdb
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\bin\Debug\Newtonsoft.Json.dll
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\bin\Debug\Newtonsoft.Json.xml
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.csproj.AssemblyReference.cache
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.FormCaptura.resources
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.Properties.Resources.resources
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.csproj.GenerateResource.cache
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.csproj.CoreCompileInputs.cache
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyec.C3A66BB0.Up2Date
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.exe
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.pdb
+C:\Users\tony1\OneDrive\Desktop\seProyectoCrediticio\obj\Debug\seProyectoCrediticio.PantallaPrincipal.resources
